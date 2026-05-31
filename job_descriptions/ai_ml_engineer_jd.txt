@@ -1,0 +1,9 @@
+AI/ML Engineer
+
+We are hiring an AI/ML Engineer to build production-ready machine learning and NLP systems.
+Required skills include Python, SQL, Machine Learning, Deep Learning, NLP, Scikit-learn, TensorFlow or PyTorch, Pandas, NumPy, XGBoost, Docker, Git, Streamlit, Model Deployment, and MLOps.
+
+The candidate should have hands-on experience with text preprocessing, TF-IDF, cosine similarity, classification models, model evaluation, and dashboard development. Experience with FastAPI, AWS, and CI/CD is a plus.
+
+Education: B.Tech, B.E., Bachelor's, Master's, or equivalent degree in Computer Science, Information Technology, Data Science, or related engineering field.
+Experience: Fresher with strong projects, internship experience, or 1+ years of applied ML experience.

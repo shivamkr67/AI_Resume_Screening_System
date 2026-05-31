@@ -1,0 +1,13 @@
+Rohan Mehta
+Email: rohan.mehta@example.com | Phone: +91 91234 56780
+
+Software Engineer with 3 years of professional experience in web application development.
+Skills: JavaScript, TypeScript, React, Node.js, Express.js, REST API, SQL, NoSQL, MongoDB, Git, Docker, AWS, CI/CD, Testing, Agile, System Design.
+
+Projects:
+- Developed a microservices-based order management platform with Node.js, React, PostgreSQL, Docker, and AWS.
+- Optimized API response time by 35% using caching and query tuning.
+- Built automated unit testing and deployment workflows with GitHub Actions.
+
+Education:
+Bachelor of Engineering in Information Technology.

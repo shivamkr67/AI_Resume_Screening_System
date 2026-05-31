@@ -1,0 +1,13 @@
+Ananya Sharma
+Email: ananya.sharma@example.com | Phone: +91 98765 43210
+
+AI/ML Engineer with 2 years of experience building NLP and machine learning projects.
+Skills: Python, SQL, Machine Learning, Deep Learning, NLP, Data Science, Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, XGBoost, Streamlit, Git, Docker, AWS, Model Deployment, Matplotlib, Seaborn, Plotly.
+
+Projects:
+- Built an NLP resume screening system using TF-IDF, cosine similarity, skill extraction, and Streamlit dashboards.
+- Developed a customer churn model with feature engineering and Random Forest, improving recall by 18%.
+- Deployed a text classification API using FastAPI, Docker, AWS, and GitHub Actions.
+
+Education:
+B.Tech in Computer Science and Engineering.

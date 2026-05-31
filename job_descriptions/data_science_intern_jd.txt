@@ -1,0 +1,8 @@
+Data Science Intern
+
+We are hiring a Data Science Intern to support analytics, feature engineering, and predictive modeling.
+Required skills include Python, SQL, Statistics, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Plotly, Excel, Tableau or Power BI, Machine Learning, and A/B Testing.
+
+The intern will clean data, build exploratory analysis notebooks, create dashboards, train classification models, and communicate insights to product teams.
+Education: Bachelor's or Master's degree in Statistics, Computer Science, Data Science, Mathematics, or engineering.
+Experience: Fresher, internship, or academic project experience.

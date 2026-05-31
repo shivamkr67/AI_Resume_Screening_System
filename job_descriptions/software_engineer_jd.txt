@@ -1,0 +1,8 @@
+Software Engineer
+
+We are looking for a Software Engineer who can design, build, test, and deploy scalable web applications.
+Required skills include JavaScript, TypeScript, React, Node.js, REST API, SQL, NoSQL, Git, Docker, AWS, Testing, CI/CD, Microservices, DSA, OOP, and System Design.
+
+The role requires hands-on experience building production APIs, frontend interfaces, automated tests, and cloud deployment workflows.
+Education: Bachelor's degree in Computer Science, Information Technology, or equivalent engineering discipline.
+Experience: 0 to 3 years including internships or strong project experience.

@@ -1,0 +1,15 @@
+flowchart LR
+    A["PDF/DOCX/TXT Resumes"] --> B["Parser Layer"]
+    C["Job Description Text/File"] --> B
+    B --> D["NLP Preprocessing"]
+    D --> E["Skill and Keyword Extraction"]
+    D --> F["TF-IDF Vectorization"]
+    F --> G["Cosine Similarity"]
+    E --> H["Skill and Keyword Match"]
+    G --> I["Ranking Engine"]
+    H --> I
+    I --> J["Recommendation System"]
+    I --> K["ML Suitability Classifier"]
+    J --> L["Streamlit Dashboard"]
+    K --> L
+    L --> M["Reports and Deployment"]

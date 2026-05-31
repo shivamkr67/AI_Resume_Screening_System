@@ -1,0 +1,13 @@
+Karan Verma
+Email: karan.verma@example.com | Phone: +91 90123 45678
+
+Backend Developer with 2 years of experience in API design and production services.
+Skills: Python, Java, FastAPI, Django, REST API, SQL, PostgreSQL, Git, Linux, Docker, Kubernetes, AWS, Microservices, Testing.
+
+Projects:
+- Built scalable REST APIs using FastAPI and PostgreSQL for a logistics platform.
+- Containerized backend services with Docker and deployed workloads on Kubernetes.
+- Improved system reliability with logging, testing, and CI/CD automation.
+
+Education:
+B.Tech in Computer Science.

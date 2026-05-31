@@ -1,0 +1,13 @@
+Priya Nair
+Email: priya.nair@example.com | Phone: +91 99887 77665
+
+Data Analyst Intern with experience in analytics, reporting, and business intelligence.
+Skills: Python, SQL, Excel, Power BI, Tableau, Statistics, Pandas, NumPy, Matplotlib, Seaborn, A/B Testing.
+
+Projects:
+- Created sales performance dashboards in Power BI and Tableau for regional revenue tracking.
+- Automated Excel and SQL reporting pipelines, reducing manual reporting time by 40%.
+- Performed A/B testing analysis and presented insights to product stakeholders.
+
+Education:
+B.Sc. in Statistics.
