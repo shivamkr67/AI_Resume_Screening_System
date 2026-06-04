@@ -1,7 +1,7 @@
 """Train candidate suitability classifiers.
 
-The model uses engineered NLP matching features so it remains interpretable for
-placement interviews and recruiter demos.
+The model uses engineered NLP matching features so the output remains easy to
+inspect and explain.
 """
 
 from __future__ import annotations

@@ -20,21 +20,6 @@ git push -u origin main
 5. Confirm Python version from `runtime.txt`.
 6. Deploy the app.
 
-## Hugging Face Spaces
-
-1. Create a new Space with Streamlit SDK.
-2. Upload the repository files.
-3. Keep `requirements.txt` at project root.
-4. Hugging Face will run `streamlit run app.py` automatically.
-
-## Render
-
-Use this start command:
-
-```bash
-streamlit run app.py --server.port $PORT --server.address 0.0.0.0
-```
-
 ## Local Production Run
 
 ```bash

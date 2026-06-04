@@ -1,12 +1,10 @@
 # AI Resume Screening & Job Matching System
 
-Production-ready NLP application for resume parsing, job description analysis, candidate ranking, skill-gap detection, and ML-based suitability prediction.
-
-This project is built for Software Engineer, AI/ML Engineer, Data Science Intern, and product-based company placement portfolios.
+Streamlit-based NLP application for resume parsing, job description analysis, candidate ranking, skill-gap detection, and ML-based suitability prediction.
 
 ## Project Overview
 
-Recruiters often screen hundreds of resumes manually. This system automates the first screening pass by extracting text from resumes, analyzing the job description, identifying skills and keywords, calculating candidate-job match scores, and recommending the most suitable candidates.
+Recruiters often screen a large number of resumes manually. This project automates the first screening pass by extracting resume text, analyzing the job description, identifying skills and keywords, calculating candidate-job match scores, and ranking the most suitable profiles.
 
 The application combines:
 
@@ -182,15 +180,16 @@ Home dashboard:
 
 ![Home dashboard](reports/screenshots/home.png)
 
-## Resume Alignment
+## Implementation Notes
 
-This project fully supports these resume bullets:
+Main parts implemented in this project:
 
-- Built an NLP-based resume screening and candidate-job matching system.
-- Implemented TF-IDF vectorization and Cosine Similarity for resume ranking.
-- Created skill extraction and keyword analysis from resumes and job descriptions.
-- Designed an AI pipeline for automated recruiter-side shortlisting.
-- Developed an interactive Streamlit application and deployed it publicly.
+- Resume parsing for PDF, DOCX, and TXT files
+- NLP preprocessing and skill extraction from resumes and job descriptions
+- TF-IDF vectorization with cosine similarity for candidate ranking
+- Skill-gap and keyword-gap recommendations
+- ML model training for candidate suitability prediction
+- Interactive Streamlit dashboard with charts and downloadable reports
 
 ## Future Improvements
 
@@ -201,6 +200,6 @@ This project fully supports these resume bullets:
 - Add email shortlisting workflow
 - Add LLM-generated interview questions from missing skills
 
-## Disclaimer
+## Note
 
-This project is for portfolio, education, and recruiter productivity demonstrations. Final hiring decisions should include human review and fair evaluation practices.
+This project is intended as a screening assistant. Final hiring decisions should still include human review and fair evaluation practices.
